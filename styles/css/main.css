@@ -1479,6 +1479,12 @@ footer ul li::marker {
     margin-left: auto;
   }
 
+  /* Two award chairs: two columns keeps the pair centered. */
+  .genai-award-section .genai-people-grid {
+    grid-template-columns: repeat(2, 99px);
+    max-width: calc(2 * 99px + var(--space-2));
+  }
+
   #organizers .genai-people-grid .organizer-card,
   .genai-people-section .genai-people-grid .organizer-card,
   #organizers .genai-people-grid .organizer-photo,
