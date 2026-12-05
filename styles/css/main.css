@@ -1101,9 +1101,8 @@ footer ul li::marker {
 }
 
 #speakers .genai-people-grid {
-  /* Six per row, so 18 speakers land as 6/6/6. Flex rather than grid so a
-     trailing partial row centers itself instead of orphaning cards on the left. */
-  --speaker-col: calc((100% - 5 * var(--space-4)) / 6);
+  /* Five columns, with the final partial row centered. */
+  --speaker-col: calc((100% - 4 * var(--space-4)) / 5);
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
